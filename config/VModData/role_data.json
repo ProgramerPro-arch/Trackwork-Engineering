@@ -1,0 +1,23 @@
+{
+  "rolesPermissions" : {
+    "default" : [ "Allow RopeMode", "Allow ScaleMode", "Allow StripMode", "Allow SchemMode", "Allow GravChangerMode", "Allow SyncRotation", "Allow ShipRemoverMode", "Allow ConnectionMode", "Allow HydraulicsMode", "Allow SliderMode", "Allow ThrusterMode", "Allow DisableCollisionsMode", "Allow PhysRopeMode" ]
+  },
+  "playersRoles" : {
+    "a83eb331-3a68-4d71-90e0-5a576b6bb06d" : {
+      "uuid" : "a83eb331-3a68-4d71-90e0-5a576b6bb06d",
+      "nickname" : "SbeevYT",
+      "role" : "default"
+    },
+    "481f518d-315b-4247-bac1-53c9f85c5169" : {
+      "uuid" : "481f518d-315b-4247-bac1-53c9f85c5169",
+      "nickname" : "Piotrekos69",
+      "role" : "default"
+    },
+    "d58baa74-2ef0-43a1-927c-d37581eeb422" : {
+      "uuid" : "d58baa74-2ef0-43a1-927c-d37581eeb422",
+      "nickname" : "Krezzi",
+      "role" : "default"
+    }
+  },
+  "allRoles" : [ "default" ]
+}

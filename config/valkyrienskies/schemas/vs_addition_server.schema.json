@@ -1,0 +1,86 @@
+{
+  "$schema" : "https://json-schema.org/draft/2019-09/schema",
+  "type" : "object",
+  "properties" : {
+    "autoCannonRecoilForce" : {
+      "type" : "number",
+      "format" : "double",
+      "description" : "The force of recoil produced by auto cannon fire on a ship"
+    },
+    "bigCannonRecoilForce" : {
+      "type" : "number",
+      "format" : "double",
+      "description" : "The force of recoil produced by big cannon fire on a ship"
+    },
+    "customAutoCannonFireRates" : {
+      "description" : "Custom autocannon breech fire rates",
+      "type" : "array",
+      "items" : {
+        "type" : "integer",
+        "format" : "int32",
+        "description" : "Custom autocannon breech fire rates"
+      }
+    },
+    "defaultBlockElasticity" : {
+      "type" : "number",
+      "format" : "double",
+      "description" : "VS2 default block elasticity"
+    },
+    "defaultBlockFriction" : {
+      "type" : "number",
+      "format" : "double",
+      "description" : "VS2 default block friction"
+    },
+    "defaultBlockHardness" : {
+      "type" : "number",
+      "format" : "double",
+      "description" : "VS2 default block hardness"
+    },
+    "defaultBlockMass" : {
+      "type" : "number",
+      "format" : "double",
+      "description" : "VS2 default block mass"
+    },
+    "disableSomeWarnings" : {
+      "type" : "boolean",
+      "description" : "Disable some annoying console logs :)"
+    },
+    "enableCheatCannonMountPeripheral" : {
+      "type" : "boolean",
+      "description" : "Enable cheat functions on cannon mount peripherals"
+    },
+    "enableCheatFlapBearingPeripheral" : {
+      "type" : "boolean",
+      "description" : "Enable cheat functions on flap bearing peripherals"
+    },
+    "fanForceMultiplier" : {
+      "type" : "number",
+      "format" : "double",
+      "description" : "Multiplier of Clockwork encased fan force"
+    },
+    "mediumCannonRecoilForce" : {
+      "type" : "number",
+      "format" : "double",
+      "description" : "The force of recoil produced by medium cannon fire on a ship"
+    },
+    "spreadMultiplier" : {
+      "type" : "number",
+      "format" : "double",
+      "description" : "I hope cannons will no longer destroy airplane cockpits"
+    },
+    "stickerCompliance" : {
+      "type" : "number",
+      "format" : "double",
+      "description" : "Compliance of sticker's constraints"
+    },
+    "stickerMaxForce" : {
+      "type" : "number",
+      "format" : "double",
+      "description" : "Max Force of sticker's constraints"
+    },
+    "$schema" : {
+      "type" : "string"
+    }
+  },
+  "additionalProperties" : false
+}

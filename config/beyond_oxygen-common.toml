@@ -1,0 +1,11 @@
+#Max range of vent, high value can cause lags
+ventRange = 2048
+#Max amount of oxygen that oxygen tank can contain (in mb)
+oxygenTankCapacity = 1200
+#How many oxygen units in 1 mb
+oxygenConsumption = 10
+#List of unbreathable dimensions
+unbreathableDimensions = ["minecraft:the_end"]
+#How many blocks vent can fill with 1 oxygen unit
+ventConsumption = 20
+
