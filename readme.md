@@ -43,7 +43,7 @@ Repozytorium zawiera wyłącznie:
 ## ⚙️ Wymagania serwera
 
 - Java 21+
-- RAM: **min. 16 GB** (zalecane **24–32 GB**)
+- RAM: **min. 16-32 GB** (zalecane **24–32 GB**)
 - CPU: wysoka wydajność single-core
 - Dysk: NVMe SSD
 
