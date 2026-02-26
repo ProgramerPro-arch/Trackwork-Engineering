@@ -1,5 +1,12 @@
 # ⚙️ Trackwork Engineering — Server Pack (Public)
 
+**Sponsored by:**  
+**Skypass Solutions sp. z o.o.**  
+https://skypass.tech  
+![Skypass Solutions](https://skypass.tech/_next/static/media/logo.4bca100c.svg)
+
+---
+
 Publiczne repozytorium **server packa** dla projektu **Trackwork Engineering** — zaawansowanego, technicznego serwera Minecraft modowanego.
 
 Repozytorium zawiera **wyłącznie pliki konfiguracyjne i techniczne serwera** (server pack).  
@@ -43,8 +50,6 @@ Repozytorium zawiera wyłącznie:
 ## ⚙️ Wymagania serwera
 
 - Java 21+
-- RAM: **min. 16-32 GB** (zalecane **24–32 GB**)
+- RAM: **min. 16–32 GB** (zalecane **24–32 GB**)
 - CPU: wysoka wydajność single-core
 - Dysk: NVMe SSD
-
----
